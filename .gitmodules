@@ -1,0 +1,6 @@
+[submodule "detection_model/SAFE"]
+	path = detection_model/SAFE
+	url = https://github.com/gadiluna/SAFE.git
+[submodule "detection_model/jTrans"]
+	path = detection_model/jTrans
+	url = https://github.com/vul337/jTrans.git

@@ -1,0 +1,25 @@
+# Core TopoRL / PPO runtime
+torch>=1.8.0
+numpy>=1.19.0
+pandas>=1.2.0
+loguru>=0.5.0
+tqdm>=4.0.0
+click>=7.0
+
+# CFG/ACFG extraction
+r2pipe>=1.8.0
+networkx>=2.1
+
+# jTrans victim model
+transformers>=4.0.0
+
+# Plotting and analysis helpers
+matplotlib>=3.0.0
+scikit-learn>=0.24.0
+
+# Optional RL integrations
+gym>=0.18.0
+stable-baselines3>=1.0.0
+
+# SAFE/GMN use TensorFlow-1-style code. Install a compatible legacy
+# TensorFlow package in a separate environment when reproducing those models.
